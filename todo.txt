@@ -1,0 +1,16 @@
+1. Do the backend work for the project
+The backend work involves the following:
+1. Desing the langraph architecture and it's flow
+2. Set up the initial features that is query tokenization and vectorization
+3. Implement the HNSW graph for efficient neartest neighbor search
+4. Implement the pipeline where once the project has been opened and the first query is made , read all the code files in the project and store them as vectors in the HSNW
+5. Implement the agent planned agent pipeline
+6. Implement the features like undo stack and redo stack 
+7. Implement the agent memory management system
+8. Implement the file format where the agent wiil store the important aspects and changes made to the file by it and the user so that it can refer to it rather than reading the entire file again and again.
+
+2. Once the backend is done for work on the frontend
+
+1. The frontend will be like vs code or anti gravity or any other typical agentic code editor
+2. Here the frontend end will be done using electron and react 
+3.The frontend will be developed by the AI
